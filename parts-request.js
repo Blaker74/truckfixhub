@@ -4,6 +4,11 @@ const components = {
     "Copy the transmission model and serial from its tag. Describe which lines are visible and where the actuator mounts.",
     "Assembly in place, maker mark or label, line connections and mounting face."
   ],
+  "Pedestal turn signal": [
+    "Side, finish, light source, voltage, stud spacing and connection",
+    "Record the installed side, lens colors and orientation, housing finish, LED or bulb, supply voltage, stud center distance with units, and plug or lead type. Mark anything you still need measured.",
+    "Installed orientation, front and back faces, mounting bracket with scale, label and connector."
+  ],
   "Starter or alternator": [
     "Engine identification and electrical connections",
     "Record the engine model and serial, unit label and connector markings. Transcribe the voltage if marked.",
