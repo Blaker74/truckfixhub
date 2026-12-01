@@ -9,6 +9,11 @@ const components = {
     "Record the installed side, lens colors and orientation, housing finish, LED or bulb, supply voltage, stud center distance with units, and plug or lead type. Mark anything you still need measured.",
     "Installed orientation, front and back faces, mounting bracket with scale, label and connector."
   ],
+  "Door window motor or regulator": [
+    "Door position, assembly scope and connector",
+    "Identify the door from the seated driver's perspective. Say whether you need the motor alone or the regulator assembly. Copy the motor label and record the plug shape, cavity count and mounting-hole pattern if visible. Mark anything unknown.",
+    "Motor label, connector face and mounting points visible on the old part. Include the regulator if you want it quoted."
+  ],
   "Starter or alternator": [
     "Engine identification and electrical connections",
     "Record the engine model and serial, unit label and connector markings. Transcribe the voltage if marked.",
