@@ -66,3 +66,8 @@ create policy edit_member on public.hub_members for update to authenticated usin
 create policy close_post on public.hub_posts for update to authenticated using(owner=(select auth.uid())) with check(owner=(select auth.uid()));
 create policy read_follows on public.hub_follows for select to authenticated using(owner=(select auth.uid()));
 create policy read_messages on public.hub_messages for select to authenticated using((select auth.uid()) in (owner,peer));
+
+create index on public.hub_follows(peer);
+create index on public.hub_posts(owner);
+create index on public.hub_replies(owner);
+notify pgrst, 'reload schema';
