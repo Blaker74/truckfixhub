@@ -71,7 +71,7 @@ function post(p){
 function composer(){return '<article><div class="row"><span class="avatar">TF</span>'+btn('What’s happening in your shop or on the road?','compose','Discussion','prompt')+'</div><hr><div class="row actions">'+btn('Truck down','compose','Truck down')+btn('Find parts','compose','Parts')+btn('Marketplace','compose','Marketplace')+'</div></article>'}
 function render(){
  $('#account').innerHTML=uid?(me()?btn('My profile','profile'):'')+' '+btn(demo?(location.protocol==='file:'?'Reset':'Exit demo'):'Sign out','exit'):btn('Sign in','signin')+btn('Join free','join','','on')
- $('#notice').innerHTML=demo?'<div class="banner">Demo · Fictional companies · Nothing is sent or saved '+'</div>':''
+ $('#notice').innerHTML=demo?'<div class="banner">Demo · Fictional companies · Nothing is sent or saved '+(location.protocol==='file:'?'':btn('Join free','join-live','','on'))+'</div>':''
  $('nav').innerHTML=['Feed','Following','Companies','Messages'].map(x=>btn(x,'nav',x,page===x?'on':'')).join('')+'<a href="https://truckfixhub.com/guides.html">Repair guides ↗</a>'
  $('aside').innerHTML='<h2>Post to the feed</h2>'+topics.map(t=>btn('+ '+t,'compose',t,'plain')).join('<br>')+'<hr><strong>Free for everyone</strong><p>No fees to join, post, list or message.</p>'+btn('Invite a friend','share')+'<hr><small>Verify businesses before making a deal. Report abuse through Contact.</small>'
  let s=$('section')
@@ -110,6 +110,7 @@ document.onclick=async e=>{
  modal('Share TruckFixHub','<p>'+text+'</p><input class="sharelink" readonly value="'+esc(link)+'">'+btn('Copy link','copy'));return
  }
  if(a==='copy'){let input=dlg.querySelector('input');input.select();try{await navigator.clipboard.writeText(input.value);b.textContent='Copied'}catch{b.textContent='Select and copy the link'}return}
+ if(a==='join-live'&&demo){serial++;uid=token='';demo=false;data={};go('Feed');return auth(true)}
  if(a==='exit'){if(demo&&location.protocol==='file:')return sample();forget();if(token)api('/auth/v1/logout?scope=local','POST').catch(()=>{});serial++;uid=token='';demo=false;data={};return go('Feed')}
  if(a==='join'||a==='signin'||!uid)return auth(a!=='signin')
  if(a==='refresh')return await refresh()
