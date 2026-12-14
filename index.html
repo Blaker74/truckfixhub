@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://truckfixhub.com/"><meta name="google-adsense-account" content="ca-pub-3966947676128256"><title>TruckFixHub | Free Trucking Industry Social Media</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://truckfixhub.com/"><meta name="google-adsense-account" content="ca-pub-3966947676128256"><title>TruckFixHub | Free Trucking Industry Social Media</title>
 <meta name="description" content="Connect with drivers, fleets, diesel shops and parts suppliers. Post a parts request, find an open bay, list a job or message another company for free.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TruckFixHub">
 <meta property="og:title" content="TruckFixHub | Free Trucking Industry Social Media"><meta property="og:description" content="Connect with drivers, fleets, diesel shops and parts suppliers. Post a parts request, find an open bay, list a job or message another company for free.">
@@ -13,9 +13,10 @@ article,dialog,button,.bubble{overflow-wrap:anywhere}footer a{display:inline-blo
 body{background:#f0f2f5;color:#202733}header{position:sticky;top:0;z-index:4;background:white;color:#0859b6;box-shadow:0 1px 6px #132d4924}header div{padding:10px 0}i{color:#193957}header button{background:#e9eff7;color:#174170}.avatar{border-radius:50%;flex:none}article,aside,nav{border-radius:12px;box-shadow:0 1px 3px #12294415}article p{margin:12px 0}nav button.on,.on,form button{background:#1063cd;color:white}nav button,nav a{padding:12px}nav,aside{position:sticky;top:86px}
 .intro{background:#113860;padding:20px}.intro h1{font-size:clamp(22px,3vw,30px);line-height:1.15;margin-bottom:8px}.intro p{margin:8px 0 15px}.prompt{flex:1;background:#f0f2f5;border-radius:24px;text-align:left;color:#46586e;font-weight:500;font-size:16px}.actions button{background:transparent;color:#42556d;flex:1;padding:9px 3px}.actions button:hover{background:#eef3f8}.actions button.on{color:#075fc5;background:#e6f1ff}.actions{gap:2px}.meta{display:flex;align-items:center;justify-content:space-between;gap:8px}.meta button{padding:6px}.feedlabel{margin:12px 2px;font-size:14px;color:#415472}.bubble{border-radius:18px}.sharelink{margin:10px 0}article{scroll-margin-top:130px}
 @media(max-width:950px){aside{position:static}}@media(max-width:700px){nav{position:static;display:grid;grid-template-columns:repeat(4,1fr);padding:4px;gap:0}nav button{font-size:13px;text-align:center;padding:10px 2px}nav a{display:none}.intro{padding:16px}header{position:static}header div{gap:4px}header button{font-size:12px;padding:9px 6px}.actions button{font-size:13px}.row .prompt{font-size:15px}article{margin-bottom:10px}#account{margin-left:auto}.meta button{font-size:13px}}
-</style>
-<header><div><b class="logo">TruckFix<i>Hub</i></b><span id="account"></span></div></header>
-<div id="notice"></div><main><nav></nav><section><h1>Trucking Industry Social Media</h1><p>Join TruckFixHub free to connect with drivers, fleets, shops and suppliers.</p></section><aside></aside></main>
+.quick-resources{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.quick-resources a{display:inline-flex;align-items:center;min-height:44px;color:#113860;background:#eaf2fc}
+</style></head>
+<body><header><div><b class="logo">TruckFix<i>Hub</i></b><span id="account"></span></div></header>
+<div id="notice"></div><main><nav></nav><section><h1>Trucking Industry Social Media</h1><p>Join TruckFixHub free to connect with drivers, fleets, shops and suppliers. Ask for heavy-duty parts, find an open service bay, or post a trucking job.</p><div class="quick-resources"><a href="/guides.html">Diesel repair guides</a><a href="/parts-request.html">Build a parts request</a></div></section><aside></aside></main>
 <footer>TruckFixHub · Free trucking industry social media<br><a href="/about.html">About</a> <a href="https://truckfixhub.com/guides.html">Repair guides</a> · <a href="https://truckfixhub.com/privacy.html">Privacy</a> · <a href="https://truckfixhub.com/terms.html">Terms</a> · <a href="https://truckfixhub.com/contact.html">Contact</a></footer>
 <dialog></dialog><div id="err" role="alert"></div>
 <script>
@@ -77,7 +78,7 @@ function render(){
  let s=$('section')
  if(!uid){
  sample(true)
- s.innerHTML='<article class="intro"><h1>Trucking Industry Social Media</h1><p>Drivers, fleets, diesel shops and parts suppliers in one feed. Find the part, fill a bay or hire a driver.</p><div class="row">'+btn('Join free','join','','on')+btn('Try sample feed','sample')+'</div></article>'+composer()+'<h2 class="feedlabel">Sample feed · Fictional companies</h2>'+data.posts.map(post).join('')
+ s.innerHTML='<article class="intro"><h1>Trucking Industry Social Media</h1><p>Drivers, fleets, diesel shops and parts suppliers in one feed. Find the part, fill a bay or hire a driver.</p><div class="row">'+btn('Join free','join','','on')+btn('Try sample feed','sample')+'</div><div class="quick-resources"><a href="/guides.html">Diesel repair guides</a><a href="/parts-request.html">Build a parts request</a></div></article>'+composer()+'<h2 class="feedlabel">Sample feed · Fictional companies</h2>'+data.posts.map(post).join('')
  data={};return}
   if(!me()){s.innerHTML=btn('Set up your company','profile');return}
  let directory=page==='Companies',inbox=page==='Messages'
